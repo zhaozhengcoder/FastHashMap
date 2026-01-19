@@ -1,0 +1,1 @@
+/Library/Developer/CommandLineTools/usr/bin/c++ -g -O0 -Wall -Wextra -Wpedantic -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/Users/zzhao/deps/boringssl/install/lib CMakeFiles/fastHashMap.dir/test_main.cpp.o -o ../bin/fastHashMap
